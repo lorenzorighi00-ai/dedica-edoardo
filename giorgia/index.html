@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061b35">
+<title>GioGio, una dedica nerazzurra 🖤💙</title>
+<style>
+:root{color-scheme:dark;--blue:#0877c9;--deep:#031426;--gold:#e7c56b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:#020b16;color:#fff;font-family:Georgia,serif}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(0,8,19,.25),rgba(0,9,22,.86)),url("https://commons.wikimedia.org/wiki/Special:FilePath/San_Siro_by_Night.jpg?width=2000") center/cover no-repeat;filter:saturate(.85);z-index:-2}
+body:after{content:"";position:fixed;inset:0;background:linear-gradient(115deg,rgba(0,91,170,.32),transparent 42%,rgba(0,0,0,.4));z-index:-1}
+.card{width:min(100%,590px);padding:30px 25px 26px;text-align:center;border:1px solid rgba(115,190,255,.55);border-radius:26px;background:linear-gradient(155deg,rgba(3,19,37,.93),rgba(2,9,20,.91));box-shadow:0 24px 90px #000b;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#0877c9 0 50%,#050505 50%)}
+.tag{font:700 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#9bd5ff;margin-top:8px}
+.crest{width:62px;height:62px;margin:17px auto 10px;border:2px solid #7bc5ff;border-radius:50%;display:grid;place-items:center;font:700 19px Arial,sans-serif;letter-spacing:-2px;color:#fff;background:linear-gradient(135deg,#0877c9 0 48%,#050505 49%)}
+h1{font-size:clamp(34px,8vw,52px);line-height:1.02;margin:12px 0;color:#fff;text-shadow:0 3px 20px #000}
+.sub{font:12px Arial,sans-serif;letter-spacing:2px;color:#9bcfff;margin:0 0 23px}
+button{border:1px solid #9bd5ff;border-radius:999px;padding:15px 25px;background:linear-gradient(100deg,#0877c9,#07518c);color:white;font:700 13px Arial,sans-serif;letter-spacing:1.2px;cursor:pointer;box-shadow:0 6px 24px #007bd866}
+button:active{transform:translateY(2px)}
+#dedica{display:none;margin:25px 0 0;padding:23px 20px;border:1px solid #287bb5;border-radius:18px;background:rgba(255,255,255,.06);font:16px/1.72 Arial,sans-serif;color:#f5f8fc;text-align:left;white-space:pre-line}
+#dedica.show{display:block;animation:reveal .65s ease both}
+#dedica p{margin:0 0 15px}
+#dedica p:last-child{margin-bottom:0}
+.footer{margin-top:24px;font:700 12px Arial,sans-serif;letter-spacing:2px;color:#a8d9ff}
+.spark{font-size:23px;margin:0 0 14px}
+@keyframes reveal{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.card{padding:27px 18px 22px}#dedica{font-size:15px;padding:19px 16px}}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="tag">Un pensiero di Natale • versione nerazzurra</div>
+<div class="crest" aria-label="Nerazzurri">IM</div>
+<h1>Ciao GioGio!</h1>
+<div class="sub">SAN SIRO • NATALE • SEMPRE FORZA INTER</div>
+<div class="spark" aria-hidden="true">🖤 💙 🖤</div>
+<button id="reveal" type="button">SCOPRI LA TUA DEDICA</button>
+<section id="dedica" role="status" aria-live="polite">
+<p>Ciao GioGio,</p>
+<p>volevo augurarti un sereno Natale e buone feste, ma non solo, volevo ringraziarti, per non uccidermi tutte le volte che ti chiamo perché ho combinato qualche casino come mio solito, per assecondare le mie bellissime idee, tipo quella della pizza, per tutte le volte che c'è del gossip da gossippare perché alla fine ci piace, ci piace.</p>
+<p>Grazie per tutti quei momenti in cui ci divertiamo e ridiamo come bimbi che in fondo siamo ancora.</p>
+<p>Ma la cosa più bella è che ho avuto la fortuna di conoscere una bravissima collega, bella, tosta e anche simpatica... FOLLIA ahah.</p>
+<p>Spero che nonostante il percorso lavorativo che ognuno di noi percorrerà, la nostra amicizia rimanga nel tempo.</p>
+<p>Un abbraccio e sempre forza Inter! 🖤💙</p>
+</section>
+<div class="footer">FINO ALLA FINE. 🖤💙</div>
+</main>
+<script>
+document.getElementById('reveal').addEventListener('click',function(){
+ document.getElementById('dedica').classList.add('show');
+ this.textContent='DEDICA SBLOCCATA 🖤💙';
+ this.disabled=true;
+});
+</script>
+</body>
+</html>
